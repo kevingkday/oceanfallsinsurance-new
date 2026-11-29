@@ -1,6 +1,46 @@
 {
-  "lastUpdated": "2026-11-22",
+  "lastUpdated": "2026-11-29",
   "articles": [
+    {
+      "title": "Marine insurers retreat from Black Sea risks",
+      "date": "2026-11-27",
+      "source": "Business Insurance",
+      "category": "Cargo & Marine",
+      "summary": "Marine insurers are raising premiums and adding territorial exclusions for vessels on the Danube and in the Black Sea as the Russia-Ukraine war escalates, and some are declining Black Sea risks outright. Exclusions now reach within 124 miles of Ukraine, Russia and Belarus, and hull and machinery premiums are up more than 50% for inland vessels and 30% for seagoing ships over the past year. Businesses shipping goods through or near the region should confirm their cargo policy's war and territorial exclusions and budget for surcharges before booking.",
+      "url": "https://www.businessinsurance.com/marine-insurers-retreat-from-black-sea-risks/"
+    },
+    {
+      "title": "Who pays when AI, not a person, causes the loss?",
+      "date": "2026-11-26",
+      "source": "Canadian Underwriter",
+      "category": "AI Risk & Regulation",
+      "summary": "At RIMS Canada, HUB International's Will Mule warned that as AI makes decisions once made by people, it is often unclear which policy responds, and that new AI wording must not be so restrictive it disrupts operations. Resilience's Canadian underwriting head said the insurer treats AI as part of a company's computer system, but expects dual authorization so AI agents cannot move money on their own. A business using AI to make decisions or payments should map which policy would respond to an AI-caused loss and put payment controls in place that underwriters will ask about.",
+      "url": "https://canadianunderwriter.ca/news/who-pays-when-ai-not-a-person-causes-the-loss/"
+    },
+    {
+      "title": "Is AI a new form of cyber risk, or just different?",
+      "date": "2026-11-25",
+      "source": "Canadian Underwriter",
+      "category": "Cyber Risk",
+      "summary": "Hub International Ontario and CFC say most cyber and tech E&O forms are addressing AI with affirmative language rather than exclusions, including clarifying that deepfake-driven payment fraud is covered. Hub expects renewal applications within 12 to 18 months to probe AI governance and dependence on AI vendors, with contingent business interruption limited by higher deductibles or lower sublimits where answers are weak. Tech companies should document their AI use policies and vendor dependencies now so their next renewal keeps full contingent business interruption cover.",
+      "url": "https://canadianunderwriter.ca/partner-content/business-lines/cyber-update/is-ai-a-new-form-of-cyber-risk-or-just-different/"
+    },
+    {
+      "title": "1Password said hackers broke into its internal systems, but customer passwords are safe",
+      "date": "2026-11-25",
+      "source": "TechCrunch",
+      "category": "Cyber Risk",
+      "summary": "Toronto-based 1Password detected an intrusion on November 19 in which an attacker used an employee's corporate GitHub account to push malicious code to internal servers and take customer names, login emails and account activity dates. The company says password vaults and secret keys were never accessible, and it serves more than 200,000 business customers. Exposed login emails fuel targeted phishing, so businesses should brief staff and check that their cyber policy covers social engineering losses and incidents that start at a vendor.",
+      "url": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/"
+    },
+    {
+      "title": "More transparency needed on surveillance pricing, privacy commissioner says",
+      "date": "2026-11-23",
+      "source": "CBC News",
+      "category": "AI Risk & Regulation",
+      "summary": "Privacy Commissioner Philippe Dufresne told the House ethics committee his office will consult and then issue formal guidance on how PIPEDA's meaningful-consent rules apply to AI-driven surveillance pricing, where prices change based on the person viewing them. He said Canadians should be told when personal data is shaping the price they see, and an NDP bill to ban the practice was introduced the same day. Businesses using personal data for dynamic pricing or personalized offers should review their consent disclosures and confirm their cyber policy includes regulatory defence for privacy investigations.",
+      "url": "https://www.cbc.ca/news/politics/privacy-commissioner-surveillance-pricing-9.7433216"
+    },
     {
       "title": "Arizona Investigating OpenAI, Others Over Possible Rogue Agents",
       "date": "2026-11-20",
@@ -24,6 +64,14 @@
       "category": "Cyber Risk",
       "summary": "Beazley Security's Q3 report documents attackers routinely bypassing multi-factor authentication by stealing live sessions, abusing device codes and harvesting tokens, while ransomware starting from exploited vulnerabilities doubled to 28% of cases. It also describes the first public breach run almost entirely by coordinated AI agents. Answer MFA and patching questions on your cyber application precisely, because an attestation that overstates your controls can be scrutinized when you file a claim.",
       "url": "https://www.insurancebusinessmag.com/ca/news/cyber/cyberattack-tactics-are-outpacing-what-renewal-forms-ask-598219.aspx"
+    },
+    {
+      "title": "OpenAI asks judge to throw out Tumbler Ridge shooting lawsuits and keep chat records sealed",
+      "date": "2026-11-19",
+      "source": "The Logic",
+      "category": "AI Risk & Regulation",
+      "summary": "OpenAI and Sam Altman have asked a U.S. federal court to dismiss all 41 lawsuits brought by victims' families, survivors, the B.C. government and the local school district, arguing chatbot conversations deserve First Amendment protection and that there was no duty to warn police. The plaintiffs allege OpenAI reviewers flagged the shooter's account as a credible threat but the company did not notify authorities. Whether AI providers owe a duty to act on what their systems detect will shape the liability of every business that deploys chatbots, so check that your tech E&O and general liability wording does not exclude AI-related bodily injury claims.",
+      "url": "https://thelogic.co/news/tumbler-ridge-shooting-openai-lawsuit-first-amendment/"
     },
     {
       "title": "De hackers kregen hun losgeld, en de verzekeraar moet de schade vergoeden",
@@ -272,54 +320,6 @@
       "category": "AI Risk & Regulation",
       "summary": "OpenAI has petitioned B.C. Supreme Court to quash the provincial privacy commissioner's investigation into how ChatGPT used personal information connected to the Tumbler Ridge shooter. It argues the probe exceeds the commissioner's authority and the production order is overbroad. The case will test how far B.C. privacy law reaches foreign AI services. What this means for your business: regulators are treating how AI tools use personal data as a privacy question, so know what customer data goes into the AI tools you use and what your vendor terms allow.",
       "url": "https://www.cbc.ca/news/canada/british-columbia/openai-tumbler-ridge-bc-privacy-commissioner-investigation-9.7401870"
-    },
-    {
-      "title": "Brokerages are now cyber targets too, Definity's MacDonald warns",
-      "date": "2026-10-28",
-      "source": "Insurance Business Canada",
-      "category": "Cyber Risk",
-      "summary": "A Definity executive told the IBAO convention that AI tools let attackers scan for weaknesses across thousands of small firms at once, so being small no longer keeps a business off the radar. He pointed to fast-growing privacy liability as a sign of how quickly per-client losses can add up. What this means for your business: assume you are a target, and make sure your cyber limits reflect how many customer records you actually hold.",
-      "url": "https://www.insurancebusinessmag.com/ca/news/cyber/brokerages-are-now-cyber-targets-too-definitys-macdonald-warns-595156.aspx"
-    },
-    {
-      "title": "Cyber insurance's next big surprise?",
-      "date": "2026-10-27",
-      "source": "Canadian Underwriter",
-      "category": "Cyber Risk",
-      "summary": "Aviva and Intact executives at IBAOcon flagged cyber accumulation, where one attack on a shared service provider hits many companies at once, citing a European attack on grocery refrigeration systems. They also noted a wave of U.S. AI exclusions and urged basic prevention like dark-web scans. What this means for your business: ask whether your policy covers losses caused by an attack on a supplier or IT provider, not just on your own systems.",
-      "url": "https://canadianunderwriter.ca/news/risk/cyber-insurances-next-big-surprise/"
-    },
-    {
-      "title": "Partial US tariff relief adds to valuation headaches for Canadian exporters and their insurers",
-      "date": "2026-10-25",
-      "source": "Insurance Business Canada",
-      "category": "Political Risk & Trade Credit",
-      "summary": "A new U.S. proclamation dropped 50% duties on some Canadian goods such as plywood, paper and packaging from Oct. 30 while adding others like valves and carpets. Each swing changes replacement costs, revenue projections and customer finances. What this means for your business: recheck insured values, business-interruption figures, cargo limits and trade credit limits whenever tariffs move, and watch for U.S. buyers under strain.",
-      "url": "https://www.insurancebusinessmag.com/ca/news/breaking-news/partial-us-tariff-relief-adds-to-valuation-headaches-for-canadian-exporters-and-their-insurers-594839.aspx"
-    },
-    {
-      "title": "As rogue AI risks grow, insurers split on covering the damage",
-      "date": "2026-10-22",
-      "source": "Dark Reading",
-      "category": "AI Risk & Regulation",
-      "summary": "Some specialty insurers now sell affirmative AI cover through endorsements, tech E&O wording or standalone policies, while several large carriers are adding ISO exclusions for generative AI to general liability. The article also lists practical controls, from vendor contract reviews to limiting AI tool permissions. What this means for your business: coverage for AI mistakes now depends heavily on which insurer you're with, so it pays to compare wording, not just price.",
-      "url": "https://www.darkreading.com/cyber-risk/cyber-insurance-covering-ai-damage"
-    },
-    {
-      "title": "Canada commercial insurance rates fall for third straight year as market split deepens",
-      "date": "2026-10-21",
-      "source": "Insurance Business Canada",
-      "category": "P&C Market",
-      "summary": "Marsh's index shows Canadian commercial rates fell 6% in Q3 2026, led by an 8% drop in property, as strong insurer results and cheaper reinsurance expand capacity. Clean, Canada-only risks benefit most, while accounts with U.S. exposure, losses or catastrophe-exposed assets see tighter terms. What this means for your business: it's a buyer's market for well-documented risks, so good submission data can win real savings or broader cover at renewal.",
-      "url": "https://www.insurancebusinessmag.com/ca/news/property-insurance/canada-commercial-insurance-rates-fall-for-third-straight-year-as-market-split-deepens-594370.aspx"
-    },
-    {
-      "title": "SME cyber insurance uptake stalls in Canada and everywhere except the US",
-      "date": "2026-10-15",
-      "source": "Insurance Business Canada",
-      "category": "Cyber Risk",
-      "summary": "CFC estimates only about 10-15% of small and mid-sized businesses in Canada carry standalone cyber cover, compared with 30-40% in the U.S., even though owners rank cyber as a top threat. The gap is blamed on how the market sells cover, not on owners being unaware. What this means for your business: if you rely on a small cyber add-on to your package policy, check whether its limits would cover a real ransomware recovery.",
-      "url": "https://www.insurancebusinessmag.com/ca/news/cyber/sme-cyber-insurance-uptake-stalls-in-canada-and-everywhere-except-the-us-593615.aspx"
     }
   ]
 }
