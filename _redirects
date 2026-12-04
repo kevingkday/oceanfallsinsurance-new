@@ -1,0 +1,4 @@
+# Legacy URL redirects (301) for old site paths flagged in Google Search Console
+/Products/Standard-Farmhouse* /personal.html 301
+/Directors-and-Officers-Insurance /directors-officers.html 301
+/products/commercial-insurance /commercial.html 301

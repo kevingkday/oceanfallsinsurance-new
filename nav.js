@@ -135,7 +135,7 @@
     el.innerHTML = `
       <nav class="fixed top-0 w-full z-50 bg-slate-900/60 backdrop-blur-xl shadow-[0_4px_40px_rgba(0,0,0,0.04)]" id="main-nav">
         <div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
-          <a href="index.html" class="text-xl font-bold tracking-tighter text-white uppercase font-['Manrope'] no-underline">Ocean Falls Insurance</a>
+          <a href="/" class="text-xl font-bold tracking-tighter text-white uppercase font-['Manrope'] no-underline">Ocean Falls Insurance</a>
           <div class="hidden lg:flex gap-2 xl:gap-3 items-center" id="desktop-nav">
             ${hubLinks}
             <a class="${aboutActive} font-['Manrope'] tracking-tight font-semibold transition-colors text-xs xl:text-sm" href="about.html">About</a>
@@ -155,11 +155,11 @@
       <!-- Mobile Menu -->
       <div id="mobile-menu" class="fixed inset-0 z-[60] bg-[#00142b]/98 backdrop-blur-xl hidden flex-col overflow-y-auto" style="display:none">
         <div class="flex justify-between items-center px-8 h-20 border-b border-white/5">
-          <a href="index.html" class="text-xl font-bold tracking-tighter text-white uppercase font-['Manrope'] no-underline">Ocean Falls</a>
+          <a href="/" class="text-xl font-bold tracking-tighter text-white uppercase font-['Manrope'] no-underline">Ocean Falls</a>
           <button id="mobile-close" class="text-white"><span class="material-symbols-outlined text-3xl">close</span></button>
         </div>
         <div class="px-8 py-6 flex flex-col gap-2">
-          <a href="index.html" class="text-white font-['Manrope'] font-semibold text-lg py-3 border-b border-white/5 no-underline">Home</a>
+          <a href="/" class="text-white font-['Manrope'] font-semibold text-lg py-3 border-b border-white/5 no-underline">Home</a>
           ${hubs.map((hub, idx) => `
             <div class="border-b border-white/5">
               <button class="mobile-acc-btn w-full flex justify-between items-center py-3 text-white font-['Manrope'] font-semibold text-lg bg-transparent border-0 cursor-pointer" data-acc="${idx}">
