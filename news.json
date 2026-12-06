@@ -1,6 +1,94 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-12-06",
   "articles": [
+    {
+      "title": "Markets/Coverages: Howden Offers Critical Infrastructure Cover for War Exclusion Gaps",
+      "date": "2026-12-04",
+      "source": "Insurance Journal",
+      "category": "Political Risk & Trade Credit",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/04/894652.htm",
+      "summary": "Howden launched new wording for critical infrastructure owners that removes the Five Powers exclusion and expands sabotage cover to include deliberate attacks by foreign states, intelligence services and their agents. The broker says conventional terrorism and sabotage policies typically exclude war and hostile-state activity, leaving gaps as the line between sabotage and warfare blurs. For a smaller business, it is a reminder to check how the war and state-actor exclusions in your property, political violence and cyber policies would treat an attack linked to a foreign government."
+    },
+    {
+      "title": "News outlets score win in OpenAI copyright fight",
+      "date": "2026-12-04",
+      "source": "Courthouse News Service",
+      "category": "AI Risk & Regulation",
+      "url": "https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight/",
+      "summary": "The Second Circuit revived Raw Story and AlterNet's lawsuit claiming OpenAI stripped author names and titles from their articles while copying them to train ChatGPT, contrary to the Digital Millennium Copyright Act. The court held that removing copyright management information during text extraction plausibly harms the publishers, so they have standing to sue. If your business trains or fine-tunes AI on content you do not own, IP infringement claims are a real exposure, and many tech E&O and media policies limit or exclude them."
+    },
+    {
+      "title": "AI cover will be born in E&S - there isn't enough case law yet for mainstream carriers",
+      "date": "2026-12-04",
+      "source": "Insurance Business",
+      "category": "Tech E&O",
+      "url": "https://www.insurancebusinessmag.com/us/news/excess-surplus/ai-cover-will-be-born-in-eands--there-isnt-enough-case-law-yet-for-mainstream-carriers-599945.aspx",
+      "summary": "DeCotis Specialty CEO Tom DeCotis says standard carriers lack the loss history and court decisions needed to price AI risk, so coverage and policy forms will develop first in the excess and surplus market. He compares the path to cyber, which started in specialty markets before standard insurers adopted it. For now, a business with meaningful AI exposure should expect to find affirmative cover through specialty markets rather than in a standard package policy."
+    },
+    {
+      "title": "IPC investigation report: Kingston Police cyberattack exposes inadequate safeguards for protecting sensitive personal information and police records",
+      "date": "2026-12-04",
+      "source": "Information and Privacy Commissioner of Ontario",
+      "category": "Cyber Risk",
+      "url": "https://www.ipc.on.ca/en/cases-of-note/kingston-police-service-board-cyberattack",
+      "summary": "Ontario's privacy commissioner found the Kingston Police Service Board lacked reasonable security safeguards when ransomware attackers entered through an employee VPN account and took records on up to 380,000 people. The IPC said the board's response to the incident was adequate overall and made five recommendations to strengthen its security. Canadian regulators are publicly grading the safeguards in place before a breach, so weak remote-access controls can lead to regulatory findings as well as a higher cyber claim, and can hurt your insurability at renewal."
+    },
+    {
+      "title": "When restoring data doesn't restore a business",
+      "date": "2026-12-03",
+      "source": "Canadian Underwriter",
+      "category": "Cyber Risk",
+      "url": "https://canadianunderwriter.ca/your-business/tech/when-restoring-data-doesnt-restore-a-business/",
+      "summary": "Ransom payments are falling, but Sophos puts average ransomware recovery costs up 11% to US$1.7 million, and the TELUS Canadian Ransomware Study finds ransoms are only about 18% of the direct cost of an incident in Canada. BOXX's claims manager says business interruption is often the largest part of a claim, and some insureds with full backups are still down for 10 days. Check your cyber policy's business interruption limit, waiting period and restoration period against how long your business could realistically be offline."
+    },
+    {
+      "title": "Could AI lawsuits expose D&O's pricing problem?",
+      "date": "2026-12-03",
+      "source": "Insurance Business",
+      "category": "AI Risk & Regulation",
+      "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/could-ai-lawsuits-expose-dandos-pricing-problem-599798.aspx",
+      "summary": "Intact Specialty Solutions' Nelson Kefauver warns that AI-related claims are hitting a D&O market where pricing may already be too low, and losses could take years to show up. NERA counted 18 AI-related securities class actions in US federal courts in the first half of 2026, already more than the 17 filed in all of 2025. Expect D&O underwriters to ask harder questions about how your leadership oversees AI and what you say publicly about it, so keep your AI claims accurate and document your governance before renewal."
+    },
+    {
+      "title": "Markets/Coverages: Coalition Unveils New Affirmative AI Coverage Endorsements",
+      "date": "2026-12-02",
+      "source": "Insurance Journal",
+      "category": "Tech E&O",
+      "url": "https://www.insurancejournal.com/news/national/2026/12/02/894319.htm",
+      "summary": "Coalition introduced endorsements that affirmatively cover AI risks: tech E&O claims from hallucinations or other AI output errors, AI-generated media content, AI regulatory penalties, and LLMjacking, where attackers hijack a company's AI accounts. A version built for small and mid-market firms addresses penalties for AI disclosure failures, such as an undisclosed customer-facing chatbot. With some insurers adding AI exclusions while others grant cover explicitly, compare the AI wording in your cyber and tech E&O renewal rather than assuming your policy is silent."
+    },
+    {
+      "title": "What's keeping businesses from calling their cyber insurer?",
+      "date": "2026-12-02",
+      "source": "Canadian Underwriter",
+      "category": "Cyber Risk",
+      "url": "https://canadianunderwriter.ca/news/whats-keeping-businesses-from-calling-their-cyber-insurer/",
+      "summary": "Statistics Canada data show 34% of Canadian businesses with 10 or more employees carried cyber insurance in 2025, yet only 6% of insured businesses hit by an incident tried to claim. BOXX specialists say fear of renewal consequences delays calls; in one case, fast reporting helped a law firm recover over $1 million of a $1.4 million fraudulent transfer over a weekend. Report suspected incidents right away, since quick action can recover funds and some insurers, BOXX among them, waive the retention for early reporting."
+    },
+    {
+      "title": "Federal data breach affected 4,600 people, organizations and 125K documents",
+      "date": "2026-12-02",
+      "source": "Canadian Underwriter (The Canadian Press)",
+      "category": "Cyber Risk",
+      "url": "https://canadianunderwriter.ca/news/risk/federal-export-data-breach-affected-4600-people-organizations-and-125000-documents/",
+      "summary": "A breach of Global Affairs Canada's NEXCOL export control system affected about 4,600 people and organizations and 125,000 documents, as part of a wider pattern of intrusions the government attributes to attackers using AI-assisted tools. Prime Minister Mark Carney warned that AI-driven cyberattacks will become more common. Exporters that filed permit applications should watch for targeted phishing using their own data, and confirm their cyber policy covers social engineering losses at a meaningful limit."
+    },
+    {
+      "title": "Third Circuit skips redo of landmark AI copyright case",
+      "date": "2026-12-02",
+      "source": "Courthouse News Service",
+      "category": "AI Risk & Regulation",
+      "url": "https://www.courthousenews.com/third-circuit-skips-redo-of-landmark-ai-copyright-case/",
+      "summary": "The Third Circuit declined to rehear Thomson Reuters v. Ross Intelligence, leaving in place its ruling that training an AI tool on Westlaw headnotes to build a competing product was not fair use. The decision stands as a leading US appellate precedent against a fair use defence for AI training on copyrighted material. Companies building AI products on third-party data should confirm their licences and check whether their tech E&O or media policy covers IP claims arising from AI training."
+    },
+    {
+      "title": "Gore, Kilpatrick & Dambrino, PLLC v. Spinnaker Insurance Co. (5th Cir. Dec. 1, 2026)",
+      "date": "2026-12-01",
+      "source": "U.S. Court of Appeals for the Fifth Circuit",
+      "category": "Cyber Risk",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca5-26-60316/pdf/USCOURTS-ca5-26-60316-0.pdf",
+      "summary": "A Mississippi law firm lost $158,425 after a fraudster posing as a real company owner hired it to collect a debt, sent a fake cheque and asked for the funds to be wired out. The Fifth Circuit upheld the denial of the firm's social engineering claim against Spinnaker and Cowbell, because the endorsement required impersonation of an existing client, vendor or employee and this was a brand-new sham relationship. Read your social engineering wording closely, since many endorsements cover only impersonation of existing business relationships and leave fake new clients uncovered."
+    },
     {
       "title": "Marine insurers retreat from Black Sea risks",
       "date": "2026-11-27",
@@ -232,94 +320,6 @@
       "category": "AI Risk & Regulation",
       "summary": "The U.S. Justice Department has set up a Super Intelligence Task Force to coordinate its criminal and civil enforcement involving AI, set enforcement priorities and write guidance on prosecuting unlawful AI-related conduct. It absorbs the earlier AI Litigation Task Force. What this means for your business: if you sell into the U.S. or use AI in customer-facing decisions, fraud controls or marketing, expect closer regulatory scrutiny and check that your D&O and E&O policies would respond to a government investigation.",
       "url": "https://www.nextgov.com/artificial-intelligence/2026/11/department-justice-forms-ai-task-force/417074/"
-    },
-    {
-      "title": "Damages related to the use of AI: Italy allows direct lawsuits against the insurer. What's next?",
-      "date": "2026-11-05",
-      "source": "Clyde & Co",
-      "category": "AI Risk & Regulation",
-      "summary": "Since September 30, a new Italian decree lets people harmed by the use of an AI system sue the at-fault party's liability insurer directly. It also lets courts order disclosure of how the AI works and presumes causation when AI Act obligations are breached. Clyde & Co expects more litigation, tighter wordings and AI questions on applications. What this means for your business: even in Canada, expect underwriters to ask more about which AI tools you use and how you supervise them, so keep an inventory of your AI tools ready before renewal.",
-      "url": "https://www.clydeco.com/en/insights/2026/11/damages-related-to-the-use-of-ai-italy-allows-1"
-    },
-    {
-      "title": "Russian hacker group claims to have posted B.C. school district information on dark web",
-      "date": "2026-11-04",
-      "source": "CBC News",
-      "category": "Cyber Risk",
-      "summary": "CBC found what appears to be a database stolen from the Burnaby School District in a September breach posted on the leak site of the Qilin ransomware-as-a-service group. Screenshots show folders such as payroll, discipline and harassment investigations, and the files had been viewed thousands of times. What this means for your business: once data is stolen, it can sit online for weeks, so make sure your cyber policy covers notification, credit monitoring and privacy claims, not just restoring your systems.",
-      "url": "https://www.cbc.ca/news/canada/british-columbia/qilin-burnaby-school-ransomware-9.7409539"
-    },
-    {
-      "title": "'Risk is heightened everywhere': Tokio Marine Kiln's Pavlos Spyropoulos",
-      "date": "2026-11-04",
-      "source": "Insurance Asia News",
-      "category": "Cargo & Marine",
-      "summary": "Tokio Marine Kiln's APAC head says high-tech shipments tied to the AI boom are getting much more valuable and are being stolen more often, even as cargo rates keep falling. He also warns that rates are no longer adequate in some specialty lines, and political violence pricing has already started to firm. What this means for your business: if you ship electronics or other high-value components, check that your per-shipment and warehouse limits match today's values while soft-market pricing lasts.",
-      "url": "https://insuranceasianews.com/risk-is-heightened-everywhere-tokio-marine-kilns-pavlos-spyropoulos/"
-    },
-    {
-      "title": "B.C. privacy watchdog launches investigation into Crime Stoppers data breach",
-      "date": "2026-11-03",
-      "source": "CBC News",
-      "category": "Cyber Risk",
-      "summary": "B.C.'s Information and Privacy Commissioner is investigating whether B.C. Crime Stoppers took reasonable steps under PIPA to protect personal information, after a breach at its tip-platform vendor exposed more than 1.5 million tips nationwide. The federal privacy commissioner is also looking into it. What this means for your business: under B.C. law you remain responsible for personal data your vendors hold for you, so review vendor security terms and confirm your cyber policy covers breaches that happen at a third party.",
-      "url": "https://www.cbc.ca/news/canada/british-columbia/oipc-investigates-crime-stoppers-data-breach-9.7407791"
-    },
-    {
-      "title": "State bill allows consumers to hold AI chatbot providers liable",
-      "date": "2026-11-03",
-      "source": "ABA Journal",
-      "category": "AI Risk & Regulation",
-      "summary": "A proposed New Jersey bill would treat AI chatbots as products under the state's product liability law and allow $5,000 per violation plus action by the attorney general. Lawyers warn that statutory damages without proof of harm could produce large class-style claims. What this means for your business: if you put a chatbot in front of customers, review what it is allowed to say, read your vendor's indemnity, and check whether your liability policies carry AI exclusions.",
-      "url": "https://www.abajournal.com/news/article/new-jersey-bill-allows-consumers-to-hold-ai-chatbots-liable-for-harms"
-    },
-    {
-      "title": "Is systemic cyber risk the next coverage frontier?",
-      "date": "2026-11-03",
-      "source": "Canadian Underwriter",
-      "category": "Cyber Risk",
-      "summary": "Cyber specialists at CFC and Hub look at July's rogue-AI-agent incident and conclude it was contained, not systemic, and that existing cyber policies respond to the loss types involved. Their bigger worry is concentration risk when many firms rely on the same AI vendors and cloud platforms. What this means for your business: list the AI and cloud vendors you depend on and confirm your cyber policy covers outages and breaches that start at a provider.",
-      "url": "https://canadianunderwriter.ca/partner-content/business-lines/cyber-update/is-systemic-cyber-risk-the-next-coverage-frontier/"
-    },
-    {
-      "title": "AI agents are moving faster than human oversight – and insurers are taking notice",
-      "date": "2026-11-02",
-      "source": "Insurance Business",
-      "category": "Tech E&O",
-      "summary": "Lockton's AI risk lead says agent-to-agent transactions leave little room for meaningful human review, and some carriers are considering underwriting and pricing agentic AI deployments differently. Supplemental applications increasingly ask for an inventory of AI tools and who is responsible for each one. What this means for your business: if you provide professional or tech services using AI agents, tighten contract liability caps and indemnities first, then confirm your tech E&O limits match how far you have deployed AI.",
-      "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/ai-agents-are-moving-faster-than-human-oversight--and-insurers-are-taking-notice-595827.aspx"
-    },
-    {
-      "title": "Why overseas shipping could leave your clients with cargo coverage gaps",
-      "date": "2026-11-02",
-      "source": "Canadian Underwriter",
-      "category": "Cargo & Marine",
-      "summary": "Lockton Canada warns that exporters shifting sales from the U.S. to Europe and Asia face longer ocean transits, more terminal storage and bigger values sitting in one place than their cross-border cargo programs assumed. It also flags rising trailer and cargo theft, much of it never reported. What this means for your business: if your shipping routes have changed, review cargo limits, storage-in-transit cover and delay coverage before the next shipment, not at renewal.",
-      "url": "https://canadianunderwriter.ca/news/risk/why-overseas-shipping-could-leave-your-clients-with-cargo-coverage-gaps/"
-    },
-    {
-      "title": "Credit insurers face rising insolvencies and tariff swings: Willis Re",
-      "date": "2026-11-01",
-      "source": "Insurance Business Canada",
-      "category": "Political Risk & Trade Credit",
-      "summary": "Willis Re says trade credit loss ratios are returning to long-term norms as claims frequency rises. It points to forecasts of a fifth straight year of rising global insolvencies, oil near US$110, and U.S. tariff shifts. Construction, chemicals, retail and transport are flagged as most at risk. What this means for your business: if a few large customers make up much of your receivables, especially in those sectors or across the border, trade credit insurance or tighter credit terms are worth a look before the new year.",
-      "url": "https://www.insurancebusinessmag.com/ca/news/breaking-news/credit-insurers-face-rising-insolvencies-and-tariff-swings-willis-re-595737.aspx"
-    },
-    {
-      "title": "Bill C-36: what Canada's proposed automated-decision rules would require",
-      "date": "2026-10-31",
-      "source": "AI for Social Good",
-      "category": "AI Risk & Regulation",
-      "summary": "Ottawa's proposed Protecting Privacy and Consumer Data Act would require organizations to publicly describe automated decision systems and explain significant decisions to affected people, with penalties up to the greater of $25 million or 5% of global revenue. It is still awaiting second reading and is a privacy bill, not a full AI law. What this means for your business: if you use software to screen, price or approve customers or staff, start documenting how it works now, since regulatory and privacy claims usually follow new rules.",
-      "url": "https://aiforsocialgood.ca/ai-law-canada/bill-c-36"
-    },
-    {
-      "title": "OpenAI asks B.C. court to quash privacy commissioner investigation of Tumbler Ridge shooting",
-      "date": "2026-10-29",
-      "source": "CBC News",
-      "category": "AI Risk & Regulation",
-      "summary": "OpenAI has petitioned B.C. Supreme Court to quash the provincial privacy commissioner's investigation into how ChatGPT used personal information connected to the Tumbler Ridge shooter. It argues the probe exceeds the commissioner's authority and the production order is overbroad. The case will test how far B.C. privacy law reaches foreign AI services. What this means for your business: regulators are treating how AI tools use personal data as a privacy question, so know what customer data goes into the AI tools you use and what your vendor terms allow.",
-      "url": "https://www.cbc.ca/news/canada/british-columbia/openai-tumbler-ridge-bc-privacy-commissioner-investigation-9.7401870"
     }
   ]
 }
