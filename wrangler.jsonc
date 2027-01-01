@@ -1,11 +1,22 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "oceanfallsinsurance-new",
-  "compatibility_date": "2026-03-21",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-31",
   "assets": {
-    "directory": "."
+    "directory": ".",
+    "binding": "ASSETS"
   },
+  "send_email": [
+    {
+      "name": "EMAIL",
+      "destination_address": "kevin@oceanfallsinsurance.com"
+    }
+  ],
   "observability": {
-    "enabled": true
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
   }
 }
